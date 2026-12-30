@@ -1,0 +1,11 @@
+<resources>
+    <color name="bg_dark">#06080B</color>
+    <color name="rail_bg">#12151B</color>
+    <color name="card_bg">#141820</color>
+    <color name="pill_bg">#151921</color>
+    <color name="card_stroke">#222834</color>
+    <color name="accent">#38BDF8</color>
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="status_ok">#22C55E</color>
+</resources>
